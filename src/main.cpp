@@ -80,6 +80,7 @@ void handleFocusFar();
 void handleFocusAuto();
 
 void setup() {
+  WiFi.setTxPower(WIFI_POWER_19_5dBm); // Set max WiFi power for better range
   Serial.begin(115200);
   Serial.println("\n=== ESP32 DevKit V1 Firing Range Camera ===");
   
